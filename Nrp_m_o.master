@@ -1,0 +1,260 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Nrp_m_o.master.cs" Inherits="Nrp_m_o" %>
+
+<!DOCTYPE html>
+
+
+<html lang="fa" dir="rtl">
+<head runat="server">
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>نیگن رز پاژ</title>
+    <link rel="stylesheet" href="./fa/css/all.css" />
+    <link rel="stylesheet" href="./style/app.css" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form_main" runat="server">
+        <nav class="navbar">
+            <div class="navMenu">
+                <img class="logoImg" src="./images/logo2.png" alt="" />
+                <a href="/">خانه</a>
+                <div class="navDrop">
+                    <a class="navDropBtn" href="./hotel.aspx">هتل ها
+                            <i class="fa fa-chevron-down"></i>
+                    </a>
+                    <div class="navDropMenu">
+                        <img class="navDropMenuimg" src="./images/dropImg.jpg" alt="" />
+                        <div class="navDropMenuCols">
+                            <div
+                                class="navDropMenuCol"
+                                style="border-left: 1px solid #c9c9c9"
+                                id="CityCol1">
+                            </div>
+                            <div
+                                class="navDropMenuCol"
+                                style="padding-right: 15px"
+                                id="CityCol2">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="navDrop">
+                    <a class="navDropBtn" href="./tour.aspx">تور ها
+            <i class="fa fa-chevron-down"></i>
+                    </a>
+
+                    <div class="navDropMenu">
+                        <img class="navDropMenuimg" src="./images/dropImg.jpg" alt="" />
+                        <div class="navDropMenuCols">
+                            <div
+                                class="navDropMenuCol"
+                                style="border-left: 1px solid #c9c9c9">
+                                <a href="#" data-img="./images/tehran.jpg">تهران</a>
+                                <a href="#" data-img="./images/mashhad.jpg">مشهد</a>
+                                <a href="#" data-img="">کیش</a>
+                                <a href="#" data-img="">قشم</a>
+                                <a href="#" data-img="">اصفهان</a>
+                            </div>
+                            <div class="navDropMenuCol" style="padding-right: 15px">
+                                <a href="#" data-img="">یزد</a>
+                                <a href="#" data-img="">کرمان</a>
+                                <a href="#" data-img="">ساری</a>
+                                <a href="#" data-img="">تبریز</a>
+                                <a href="#" data-img="">سایر شهر ها</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="./flight.aspx">پرواز</a>
+                <a href="./AboutUs.aspx">درباره ما</a>
+                <a href="./ContactUs.aspx">ارتباط با ما</a>
+            </div>
+            <button class="mobNavBtn"><i class="fa fa-bars"></i></button>
+            <img class="logoImg2" src="./images/logo2.png" alt="" />
+            <div class="loginBTN">ورود / ثبت نام</div>
+        </nav>
+
+        <div>
+            <asp:ContentPlaceHolder ID="CPH_Body" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+        <footer class="footer">
+            <div class="footerInner">
+                <div class="footerCol footerBrand">
+                    <div class="footerLogo">
+                        <img src="./images/logo.png" alt="Logo" />
+                    </div>
+
+                    <span class="footerTitle">NeginRosePazh.ir</span>
+
+                    <p class="footerDesc">
+                        رزرو آنلاین هتل و تورهای داخلی و خارجی با بهترین قیمت، ضمانت کیفیت و
+            پشتیبانی ۲۴ ساعته.
+                    </p>
+
+                    <%-- <div class="footerTrust">
+            <span>✔ بهترین قیمت</span>
+            <span>✔ پشتیبانی سریع</span>
+            <span>✔ پرداخت امن</span>
+          </div>--%>
+                </div>
+
+                <div class="footerCol footerLinks">
+                    <h4>لینک‌های سریع</h4>
+                    <a href="/">خانه</a>
+                    <a href="./hotels.html">هتل ها</a>
+                    <a href="./tours.html">تور ها</a>
+                    <a href="#">درباره ما</a>
+                    <a href="#">ارتباط با ما</a>
+                </div>
+
+                <div class="footerCol footerLinks">
+                    <h4>شهرهای محبوب</h4>
+                    <a href="#">تور مشهد</a>
+                    <a href="#">تور کیش</a>
+                    <a href="#">تور استانبول</a>
+                    <a href="#">تور آنتالیا</a>
+                    <a href="#">تور دبی</a>
+                </div>
+
+                <div class="footerCol footerContact">
+                    <h4>اطلاعات تماس</h4>
+
+                    <div class="contactRow">
+                        <i class="bx bx-phone"></i>
+                        <span>051-33011-4505</span>
+                    </div>
+
+                    <div class="contactRow">
+                        <i class="bx bx-envelope"></i>
+                        <span>NRP724.co@gmail.com</span>
+                    </div>
+
+                    <div class="contactRow">
+                        <i class="bx bx-map"></i>
+                        <span>مشهد، میدان راه آهن- ابتدای خیابان هاشمی نژاد - جنب هتل صدف</span>
+                    </div>
+
+                    <div class="footerSocials">
+                        <a class="footerSocialssingle" href="#">
+                            <img src="./images/eitaLogo.png" alt="Eita" />
+                        </a>
+                        <a class="footerSocialssingle" href="#">
+                            <img src="./images/instaLogo.png" alt="Instagram" />
+                        </a>
+                        <a class="footerSocialssingle" href="#">
+                            <img src="./images/whatsAppLogo.png" alt="Whatsapp" />
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </form>
+    <script src="./js/jquery.js"></script>
+    <script src="./js/main.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            city_();
+            $(function () {
+                const $img = $(".navDropMenuimg").first(); 
+                const defaultSrc = $img.attr("src") || "";
+                if (!$img.length) return;
+                $(document).off("mouseenter.citypreview mouseleave.citypreview");
+                $(document).on("mouseenter.citypreview", ".navDropMenu a", function () {
+                    const newSrc = $(this).attr("data-img");
+                    if (newSrc) $img.attr("src", newSrc);
+                    else $img.attr("src", defaultSrc);
+                }
+                );
+                $(document).on("mouseleave.citypreview", ".navDropMenu", function () {
+                    if (defaultSrc) $img.attr("src", defaultSrc);
+                });
+            });
+
+
+            function buildCityImgUrl(pic) {
+                if (!pic) return "";
+                return `/lipar/image.ashx?name=${encodeURIComponent(pic)}`;
+            }
+            function renderCities(list) {
+                const $c1 = $("#CityCol1");
+                const $c2 = $("#CityCol2");
+                $c1.empty();
+                $c2.empty();
+
+                if (!list || !list.length) {
+                    $c1.html('<span class="text-muted">شهری یافت نشد</span>');
+                    return;
+                }
+
+                const half = Math.ceil(list.length / 2);
+
+                list.forEach((it, idx) => {
+                    const name = escapeHtml(it.dis);
+
+                    const img = buildCityImgUrl(it.pic);
+                    const a = `<a href="#" data-id="${it.id}" data-img="${escapeHtml(
+                        img
+                    )}">${name}</a>`;
+
+                    (idx < half ? $c1 : $c2).append(a);
+                });
+            }
+            function city_() {
+                $.ajax({
+                    type: "POST",
+                    url: "/lipar/Api/hotel/list/city",
+                    data: JSON.stringify({ pid: 87, top: 10 }),
+                    contentType: "application/json; charset=utf-8",
+                    dataType: "json",
+                    success: function (rs) {
+                        const list = rs && rs.data ? rs.data : [];
+                        renderCities(list);
+                    },
+                    error: function (xhr) {
+                        console.log("API Error", xhr);
+                    },
+                });
+            }
+        });
+
+
+        function escapeHtml(s) {
+            return String(s ?? "")
+                .replaceAll("&", "&amp;")
+                .replaceAll("<", "&lt;")
+                .replaceAll(">", "&gt;")
+                .replaceAll('"', "&quot;")
+                .replaceAll("'", "&#39;");
+        }
+
+        function clamp(n, min, max) {
+            n = Number(n);
+            if (Number.isNaN(n)) n = 0;
+            return Math.max(min, Math.min(max, n));
+        }
+
+        function toPersianDigits(str) {
+            return String(str).replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]);
+        }
+
+        function formatToman(n) {
+            const x = Number(n || 0);
+            const en = x.toLocaleString("en-US");
+            return toPersianDigits(en);
+        }
+
+        function imgUrlFromPic(pic) {
+            if (!pic) return "./images/tourTest.jpg";
+            return `/lipar/image.ashx?name=${encodeURIComponent(
+                pic
+            )}&v=${Date.now()}`;
+        }
+    </script>
+    <asp:ContentPlaceHolder ID="CPH_js" runat="server">
+    </asp:ContentPlaceHolder>
+</body>
+</html>

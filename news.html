@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech News & Tutorials</title>
+    <link rel="stylesheet" href="./style/app.css">
+    <link rel="stylesheet" href="./style/news.css">
+</head>
+<body>
+    <div class="container">
+        <div class="page-header">
+            <h1>اخبار و مقالات</h1>
+            <p>جدیدترین اخبار و مقالات شرکت مسافربری نگین رز پاژ</p>
+        </div>
+        
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">همه مقالات</button>
+            <button class="filter-btn" data-filter="tutorial">آموزش ها</button>
+            <button class="filter-btn" data-filter="news">اخبار</button>
+            <button class="filter-btn" data-filter="tech">مقالات</button>
+        </div>
+        
+        <div class="cards-grid">
+            <div class="card" data-category="tutorial">
+                <div class="card-text">
+                    <span class="card-category tutorial">آموزشی</span>
+                    <h3 class="card-title">اقدام برای ویزای کشور های ارمنستان و گرجستان</h3>
+                    <p class="card-description">اموزش گام به گام مشاوران ما برای اقدا ویزای کشور های ارمنستان و گرجستان جهت راحتی و سرعت کار شما کاربران گرامی</p>
+                    <button class="read-more-btn">مشاهده ادامه</button>
+                </div>
+                <div class="card-image-container">
+                    <img src="./images/newsTest.jpg" alt="CSS Grid Tutorial" class="card-image">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+<script src="./js/jquery.js"></script>
+<script src="./js/news.js"></script>
+</html>

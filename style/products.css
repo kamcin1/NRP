@@ -1,0 +1,740 @@
+:root{
+    --primary-color : #287194;
+
+    --primary-text : #4c535a;
+}
+
+@font-face {
+    font-family: 'castle';
+    src: url("../fonts/Far.Fanni.ttf") format('opentype');
+}
+
+@font-face {
+    font-family: 'uniSan';
+    src: url("../fonts/Uni\ Sans\ Heavy.otf") format('opentype');
+}
+
+@font-face {
+    font-family: 'shabnam';
+    src: url("../fonts/Shabnam-FD.woff2") format('opentype');
+}
+
+@font-face {
+    font-family: 'fani';
+    src: url("../fonts/Far.Fanni.ttf") format('truetype');
+}
+
+@font-face {
+    font-family: 'beyroot';
+    src: url("../fonts/Mj\ Beirut\ Light\ .ttf") format('opentype');
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+    font-family: "shabnam", sans-serif;
+    background-color: #ffffff;
+    position: relative;
+}
+
+a{
+    text-decoration: none;
+}
+
+button{
+    cursor: pointer;
+    border: none;
+    font-family: 'shabnam';
+}
+
+.topHeader{
+    width: 100%;
+    height: 175px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    padding: 15px 25px;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+}
+
+.topLogo{
+    width: 100%;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.topLogo img{
+    height: 90%;
+}
+
+.topLevels{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.singleLevel{
+    height: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #cccccc;
+    font-size: 14px;
+    gap: 7px;
+}
+
+.singleLevel i{
+    font-size: 24px;
+}
+
+.singleLevel.active{
+    color: var(--primary-color);
+}
+
+.topSeprator{
+    width: 140px;
+    height: 1px;
+    background-color: #cccccc;
+}
+
+.topSeprator.active{
+    background-color: var(--primary-color);
+}
+
+.mainContainer{
+    width: 100%;
+    height: 100%;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.guestInfoCont{
+    width: 71%;
+    height: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    gap: 25px;
+}
+
+.roomInfo{
+    width: 100%;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    box-shadow: rgba(0, 0, 0, 0.18) 0px 2px 4px;
+    border-radius: 15px;
+    gap: 7px;
+}
+
+.secTitleSep{
+    width: 100%;
+    height: 1px;
+    background-color: #cccccc;
+}
+
+.roomInfoTitle{
+    color: #a1a1a1;
+    font-size: 14px;
+}
+
+.mainRoomInf{
+    width: 100%;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 15px;
+    margin-top: 7px;
+}
+
+.hotelInf{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    height: 100%;
+    gap: 15px;
+}
+
+.hotelName{
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.hotelAddr{
+    font-size: 14px;
+    color: #a1a1a1;
+}
+
+.mainSecSep{
+    height: 100%;
+    width: 1px;
+    background-color: #cccccc;
+}
+
+.hotelInOut{
+    height: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 20px;
+}
+
+.hotleTimeCont{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    margin-top: 7px;
+    font-size: 16x;
+    font-weight: bold;
+    gap: 12px;
+}
+
+.hotelTimeTitle{
+    font-size: 14px;
+    color: #a1a1a1;
+}
+
+.hotelPrice{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    margin-top: 7px;
+    gap: 12px;
+}
+
+.hotelPriceTitle{
+    font-size: 14px;
+    color: #a1a1a1;
+    font-weight: bold;
+}
+
+.hotelPriceMain{
+    font-size: 18px;
+    color: var(--primary-color);
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+.personInfo{
+    width: 100%;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    box-shadow: rgba(0, 0, 0, 0.18) 0px 2px 4px;
+    border-radius: 15px;
+    gap: 7px;
+}
+
+.personInfoTitle{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.personInfoDesc{
+    color: #a1a1a1;
+    font-size: 14px;
+}
+
+.personInfoMain{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 7px;
+}
+
+.formPersonInf{
+    width: calc(100% / 4.1);
+    height: 50px;
+    font-size: 16px;
+    padding-right: 15px;
+    border: 1px solid #a1a1a1;
+    border-radius: 15px;
+    font-family: 'shabnam';
+}
+
+.personsCont{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    gap: 25px;
+}
+
+.buttunCont{
+    position: relative;
+    width: 100%;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.subBtn{
+    width: 100%;
+    height: 50px;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border-radius: 15px;
+}
+
+.subBtn a{
+  color: inherit;
+}
+
+/* =========================
+   personFinalSub (Summary)
+   ========================= */
+
+.personFinalSub {
+  width: 100%;
+}
+
+.finalSubCard {
+  width: 100%;
+  background: #fff;
+  padding: 16px;
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.18) 0px 2px 4px;
+}
+
+.finalSubHeader {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.finalSubTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 20px;
+  color: var(--primary-text);
+}
+
+.finalSubTitle i {
+  font-size: 26px;
+  color: var(--primary-text);
+}
+
+.finalSubEditBtn {
+  height: 44px;
+  padding: 0 16px;
+  border-radius: 12px;
+  border: 1px solid var(--primary-color);
+  background: #fff;
+  color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.finalSubEditBtn i {
+  font-size: 18px;
+}
+
+.finalSubBody {
+  margin-top: 14px;
+}
+
+.finalSubInfoGrid {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.finalSubInfoCol {
+  flex: 1;
+  min-width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.finalSubInfoItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  line-height: 1.9;
+}
+
+.finalSubLabel {
+  color: #6f7780;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.finalSubValue {
+  color: #1f2a33;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.finalSubBadgeRow {
+  margin-top: 10px;
+}
+
+.finalSubBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #f2f4f7;
+  color: #6f7780;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.finalSubTableWrap {
+  margin-top: 14px;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e6e6e6;
+}
+
+.finalSubTable {
+  width: 100%;
+  border-collapse: collapse;
+  direction: rtl;
+}
+
+.finalSubTable thead th {
+  background: #f7f7f7;
+  color: #6f7780;
+  font-weight: bold;
+  font-size: 14px;
+  text-align: right;
+  padding: 12px 14px;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.finalSubTable tbody td {
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #1f2a33;
+  border-bottom: 1px solid #efefef;
+}
+
+.finalSubTable tbody tr:last-child td {
+  border-bottom: none;
+}
+
+@media (max-width: 768px){
+
+  /* Page paddings */
+  .topHeader{
+    height: auto;
+    padding: 12px 14px;
+    gap: 10px;
+  }
+
+  .mainContainer{
+    padding: 14px;
+  }
+
+  /* Logo row */
+  .topLogo{
+    height: auto;
+  }
+  .topLogo img{
+    height: 46px;
+  }
+
+  /* Steps (topLevels) => horizontal scroll */
+  .topLevels{
+    height: auto;
+    justify-content: flex-start;
+    gap: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .topLevels::-webkit-scrollbar{
+    height: 6px;
+  }
+
+  .singleLevel{
+    min-width: 110px;
+    height: auto;
+    flex: 0 0 auto;
+    font-size: 12px;
+    gap: 6px;
+  }
+  .singleLevel i{
+    font-size: 20px;
+  }
+
+  .topSeprator{
+    width: 36px;
+    flex: 0 0 auto;
+  }
+
+  /* Main container width */
+  .guestInfoCont{
+    width: 100%;
+    gap: 16px;
+  }
+
+  /* Hotel card layout => stacked */
+  .roomInfo{
+    padding: 14px;
+  }
+
+  .mainRoomInf{
+    height: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .hotelInf{
+    gap: 10px;
+  }
+
+  .hotelName{
+    font-size: 16px;
+  }
+
+  .hotelAddr{
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  /* Vertical separator becomes horizontal line on mobile */
+  .mainSecSep{
+    width: 100%;
+    height: 1px;
+  }
+
+  .hotelInOut{
+    width: 100%;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hotleTimeCont{
+    margin-top: 0;
+    gap: 6px;
+    font-size: 14px;
+  }
+
+  .hotelPrice{
+    margin-top: 0;
+    align-items: flex-start;
+  }
+
+  .hotelPriceMain{
+    font-size: 16px;
+  }
+
+  /* Final summary header => stacked */
+  .finalSubHeader{
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .finalSubTitle{
+    font-size: 16px;
+  }
+
+  .finalSubEditBtn{
+    width: 100%;
+    justify-content: center;
+    height: 42px;
+  }
+
+  /* Info grid => single column */
+  .finalSubInfoGrid{
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .finalSubInfoCol{
+    min-width: 100%;
+  }
+
+  /* Table => scrollable on small screens */
+  .finalSubTableWrap{
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .finalSubTable{
+    min-width: 520px; /* ensures columns don’t crush */
+  }
+
+  /* Button */
+  .buttunCont{
+    min-height: 90px;
+  }
+
+  .subBtn{
+    height: 48px;
+    border-radius: 14px;
+  }
+}
+
+@media (max-width: 768px){
+
+  /* General paddings */
+  .topHeader{
+    height: auto;
+    padding: 12px 14px;
+    gap: 10px;
+  }
+  .mainContainer{
+    padding: 14px;
+  }
+
+  /* Logo row */
+  .topLogo{
+    height: auto;
+  }
+  .topLogo img{
+    height: 46px;
+  }
+
+  /* Steps => horizontal scroll */
+  .topLevels{
+    height: auto;
+    justify-content: flex-start;
+    gap: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .singleLevel{
+    min-width: 110px;
+    height: auto;
+    flex: 0 0 auto;
+    font-size: 12px;
+    gap: 6px;
+  }
+  .singleLevel i{
+    font-size: 20px;
+  }
+  .topSeprator{
+    width: 36px;
+    flex: 0 0 auto;
+  }
+
+  /* Main container width */
+  .guestInfoCont{
+    width: 100%;
+    gap: 16px;
+  }
+
+  /* Hotel info card => stacked */
+  .roomInfo{
+    padding: 14px;
+  }
+  .mainRoomInf{
+    height: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+  .hotelInf{
+    gap: 10px;
+  }
+  .hotelName{
+    font-size: 16px;
+  }
+  .hotelAddr{
+    font-size: 13px;
+    line-height: 1.9;
+  }
+  .mainSecSep{
+    width: 100%;
+    height: 1px;
+  }
+  .hotelInOut{
+    width: 100%;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .hotleTimeCont{
+    margin-top: 0;
+    gap: 6px;
+    font-size: 14px;
+  }
+  .hotelPrice{
+    margin-top: 0;
+  }
+  .hotelPriceMain{
+    font-size: 16px;
+  }
+
+  /* ✅ Forms (personInfoMain) => 1 column */
+  .personInfo{
+    padding: 14px;
+  }
+
+  .personInfoMain{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 10px;
+    width: 100%;
+  }
+
+  /* inputs/select full width */
+  .formPersonInf{
+    width: 100% !important;
+    height: 48px;
+    border-radius: 12px;
+    font-size: 14px;
+  }
+
+  /* ✅ Submit button */
+  .buttunCont{
+    min-height: 90px;
+  }
+  .subBtn{
+    height: 48px;
+    border-radius: 14px;
+  }
+}
